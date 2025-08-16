@@ -1,0 +1,17 @@
+{
+  "email": {
+    "user": "17875560247@163.com",
+    "pass": "SFcGkiKgGFmjM9ji"
+  },
+ "mysql": {
+      "host": "81.68.86.146",
+      "port": 3308,
+      "password": "123456"
+    },
+
+    "redis":{
+      "host": "81.68.86.146",
+      "port": 6380,
+      "password": "123456"
+    }
+}
